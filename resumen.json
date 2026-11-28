@@ -1,0 +1,279 @@
+{
+  "categorias": {
+    "modalidad": [
+      "Bimodal (dual)",
+      "Presencial",
+      "Telepresencial",
+      "Virtual"
+    ],
+    "tipo_formacion": [
+      "Curso",
+      "Diplomatura",
+      "Otro",
+      "Programa",
+      "Taller"
+    ],
+    "unidad_academica": [
+      "Administracion de Empresas",
+      "Arquitectura",
+      "Casa de la Felicidad",
+      "Centro de Atencion Psicologica",
+      "Centro de Ciencia Basica",
+      "Centro de Conciliacion",
+      "Centro de Conciliacion y Arbitraje",
+      "Centro de Desarrollo Empresarial",
+      "Centro de Produccion Audiovisual",
+      "Centro de Refrigeracion y Climatizacion",
+      "Ciencias Politicas",
+      "Colegio",
+      "Comunicacion Social",
+      "Deportes",
+      "Derecho",
+      "Diseño Grafico",
+      "Diseño Industrial",
+      "Diseño de Vestuario",
+      "Economia",
+      "Educacion",
+      "Enfermeria",
+      "Filosofia",
+      "Historia",
+      "Ingenieria Administrativa",
+      "Ingenieria Aeronautica",
+      "Ingenieria Electrica",
+      "Ingenieria Industrial",
+      "Ingenieria Industrial - Diseño Industrial",
+      "Ingenieria Mecanica",
+      "Ingenieria Quimica",
+      "Ingenieria en Entretenimiento Digital",
+      "Ingenieria en Tecnologias de la Informacion y las Comunicaciones",
+      "Laboratorio Financiero",
+      "Laboratorios",
+      "Medicina",
+      "Negocios Internacionales",
+      "Psicologia",
+      "Publicidad",
+      "Sistemas de Bibliotecas",
+      "Teologia",
+      "Trabajo Social"
+    ],
+    "programa_nuevo": [
+      "NO",
+      "SI"
+    ],
+    "formacion_abierta": [
+      "NO",
+      "SI"
+    ],
+    "programa_en_convenio": [
+      "NO",
+      "SI"
+    ],
+    "mes_inicio": [
+      "Abril",
+      "Agosto",
+      "Diciembre",
+      "Enero",
+      "Febrero",
+      "Julio",
+      "Junio",
+      "Marzo",
+      "Mayo",
+      "Noviembre",
+      "Octubre",
+      "Septiembre"
+    ],
+    "jornada": [
+      "Mañana",
+      "Noche",
+      "Tarde"
+    ],
+    "tipo_semana": [
+      "Entre semana",
+      "Fin de semana",
+      "Mixto"
+    ]
+  },
+  "categorias_entrenamiento": {
+    "modalidad": [
+      "Bimodal (dual)",
+      "Presencial",
+      "Telepresencial",
+      "Virtual"
+    ],
+    "tipo_formacion": [
+      "Curso",
+      "Diplomatura",
+      "Otro",
+      "Programa",
+      "Taller"
+    ],
+    "unidad_academica": [
+      "Administracion de Empresas",
+      "Arquitectura",
+      "Casa de la Felicidad",
+      "Centro de Atencion Psicologica",
+      "Centro de Ciencia Basica",
+      "Centro de Conciliacion",
+      "Centro de Conciliacion y Arbitraje",
+      "Centro de Desarrollo Empresarial",
+      "Centro de Produccion Audiovisual",
+      "Centro de Refrigeracion y Climatizacion",
+      "Ciencias Politicas",
+      "Colegio",
+      "Comunicacion Social",
+      "Deportes",
+      "Derecho",
+      "Diseño Grafico",
+      "Diseño Industrial",
+      "Diseño de Vestuario",
+      "Economia",
+      "Educacion",
+      "Enfermeria",
+      "Filosofia",
+      "Historia",
+      "Ingenieria Administrativa",
+      "Ingenieria Aeronautica",
+      "Ingenieria Electrica",
+      "Ingenieria Industrial",
+      "Ingenieria Industrial - Diseño Industrial",
+      "Ingenieria Mecanica",
+      "Ingenieria Quimica",
+      "Ingenieria en Entretenimiento Digital",
+      "Ingenieria en Tecnologias de la Informacion y las Comunicaciones",
+      "Laboratorio Financiero",
+      "Laboratorios",
+      "Medicina",
+      "Negocios Internacionales",
+      "Psicologia",
+      "Publicidad",
+      "Sistemas de Bibliotecas",
+      "Teologia",
+      "Trabajo Social"
+    ],
+    "programa_nuevo": [
+      "NO",
+      "SI"
+    ],
+    "formacion_abierta": [
+      "NO",
+      "SI"
+    ],
+    "programa_en_convenio": [
+      "NO",
+      "SI"
+    ],
+    "mes_inicio": [
+      "Abril",
+      "Agosto",
+      "Diciembre",
+      "Enero",
+      "Febrero",
+      "Julio",
+      "Junio",
+      "Marzo",
+      "Mayo",
+      "Noviembre",
+      "Octubre",
+      "Septiembre"
+    ],
+    "jornada": [
+      "Mañana",
+      "Noche",
+      "Tarde"
+    ],
+    "tipo_semana": [
+      "Entre semana",
+      "Fin de semana",
+      "Mixto"
+    ]
+  },
+  "rangos": {
+    "grupo": {
+      "min": 1,
+      "max": 41
+    },
+    "intensidad_horaria": {
+      "min": 1,
+      "max": 500
+    },
+    "frecuencia_dias": {
+      "min": 1,
+      "max": 6
+    },
+    "cupo_minimo": {
+      "min": 1,
+      "max": 200
+    },
+    "valor_programa": {
+      "min": 20000,
+      "max": 40696480
+    }
+  },
+  "n": 794,
+  "apertura": {
+    "SI": 470,
+    "NO": 324
+  },
+  "meses": [
+    {
+      "mes_inicio": "Enero",
+      "NO": 11,
+      "SI": 59
+    },
+    {
+      "mes_inicio": "Febrero",
+      "NO": 30,
+      "SI": 77
+    },
+    {
+      "mes_inicio": "Marzo",
+      "NO": 41,
+      "SI": 53
+    },
+    {
+      "mes_inicio": "Abril",
+      "NO": 26,
+      "SI": 60
+    },
+    {
+      "mes_inicio": "Mayo",
+      "NO": 30,
+      "SI": 56
+    },
+    {
+      "mes_inicio": "Junio",
+      "NO": 35,
+      "SI": 39
+    },
+    {
+      "mes_inicio": "Julio",
+      "NO": 34,
+      "SI": 68
+    },
+    {
+      "mes_inicio": "Agosto",
+      "NO": 42,
+      "SI": 45
+    },
+    {
+      "mes_inicio": "Septiembre",
+      "NO": 39,
+      "SI": 4
+    },
+    {
+      "mes_inicio": "Octubre",
+      "NO": 27,
+      "SI": 2
+    },
+    {
+      "mes_inicio": "Noviembre",
+      "NO": 9,
+      "SI": 6
+    },
+    {
+      "mes_inicio": "Diciembre",
+      "NO": 0,
+      "SI": 1
+    }
+  ]
+}

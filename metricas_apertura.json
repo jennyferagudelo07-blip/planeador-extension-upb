@@ -1,0 +1,74 @@
+{
+  "modelo": "Red neuronal MLP",
+  "escenario": "A_Todas",
+  "columnas": [
+    "modalidad",
+    "tipo_formacion",
+    "unidad_academica",
+    "grupo",
+    "programa_nuevo",
+    "formacion_abierta",
+    "programa_en_convenio",
+    "intensidad_horaria",
+    "mes_inicio",
+    "jornada",
+    "tipo_semana",
+    "frecuencia_dias",
+    "cupo_minimo",
+    "valor_programa"
+  ],
+  "numericas": [
+    "grupo",
+    "intensidad_horaria",
+    "frecuencia_dias",
+    "cupo_minimo",
+    "valor_programa"
+  ],
+  "categoricas": [
+    "modalidad",
+    "tipo_formacion",
+    "unidad_academica",
+    "programa_nuevo",
+    "formacion_abierta",
+    "programa_en_convenio",
+    "mes_inicio",
+    "jornada",
+    "tipo_semana"
+  ],
+  "clases": {
+    "0": "NO",
+    "1": "SI"
+  },
+  "umbral": 0.5,
+  "n_entrenamiento": 636,
+  "n_prueba": 158,
+  "validacion": "Exploratoria agrupada, no temporal",
+  "probabilidades_calibradas": false,
+  "versiones": {
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3"
+  },
+  "metricas_prueba": {
+    "accuracy": 0.759493670886076,
+    "balanced_accuracy": 0.7455119680851063,
+    "precision_no": 0.7166666666666667,
+    "recall_no": 0.671875,
+    "f1_no": 0.6935483870967742,
+    "roc_auc": 0.8384308510638299,
+    "ap_no": 0.7660700890368324,
+    "brier": 0.18014394986651291
+  },
+  "matriz_prueba": [
+    [
+      43,
+      21
+    ],
+    [
+      17,
+      77
+    ]
+  ]
+}
