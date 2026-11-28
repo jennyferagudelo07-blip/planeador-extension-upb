@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+*.xlsx
+*.xls
+Planeador*.csv
+.ipynb_checkpoints/
