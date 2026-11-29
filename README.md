@@ -1,4 +1,4 @@
-# Planeador predictivo de Educación Continua · Extensión UPB
+# Planeador predictivo de Formación Continua · Extensión UPB
 
 Prototipo académico de minería de datos, 2026. Integra selección de factores, clasificación supervisada y Apriori. No contiene la sábana histórica, notebooks con salidas individuales, identificadores ni datos personales. Los agregados, nombres de categorías y modelo entrenado pueden constituir información institucional: solicitar autorización antes de compartir. Mantener repositorio y aplicación privados cuando corresponda.
 
